@@ -1,5 +1,12 @@
 # itel S26 Ultra / Unisoc T7300 Gaming Performance Scripts
 
+> [!WARNING]
+> **Thermal & Battery Safety Warning**
+> - **Use at your own risk:** `pubg.sh` pauses Unisoc's userspace thermal daemon (`thermald`) and locks CPU and GPU clocks (`23100000.gpu`) to maximum `performance` mode, which increases power draw and heat output.
+> - **Monitor temperatures:** While kernel-level emergency cutoffs remain active, prolonged gaming without `thermald` can cause high skin/battery temperatures and accelerated battery wear. Never play while charging, and avoid letting battery temperatures exceed **44°C–45°C**.
+> - **Restore normal mode afterward:** Always run `normal.sh` (or reboot) after finishing your gaming session so `thermald` resumes and clocks return to daily battery-saving governors (`sprd-governor` / `schedutil`).
+
+
 Lightweight root shell scripts for sustained gaming performance (PUBG Mobile, etc.) on the **itel S26 Ultra** (Unisoc T7300 / Mali-G57 MP2, Android 15).
 
 ## Scripts
